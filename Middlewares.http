@@ -1,0 +1,27 @@
+@Host= http://localhost:5169
+### 
+GET {{Host}}/
+Accept: application/json
+
+### 
+GET {{Host}}/students
+Accept: application/json
+
+### 
+GET {{Host}}/teachers
+Accept: application/json
+
+### 
+GET {{Host}}/?admin=true
+Accept: application/json
+
+### 
+GET {{Host}}/api
+Accept: application/json
+
+### 
+GET {{Host}}/anything
+Accept: application/json
+
+
+###
